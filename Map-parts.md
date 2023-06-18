@@ -72,7 +72,7 @@ Offsets from [MapPartData](#MapPartData)
 |0x50|uint||Always 0
 
 ## MapPartInstanceAnimationFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x1|Translation|
 |0x2|RotationX|
@@ -169,7 +169,7 @@ Offsets from [MapPartData](#MapPartData)
 |0x20|uint||Always 0
 
 ## MapPartSwitchFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x1|Animation|
 |0x2|Loop|
