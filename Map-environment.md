@@ -147,7 +147,7 @@ Offsets from [EnvironmentPack](#EnvironmentPack)
 |0x32|ushort||Always 0
 
 ## PostParamsTimeIntervalFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x1|Indoor|
 |0x2|CloudPlane|
@@ -235,7 +235,7 @@ Offsets from [EnvironmentPack](#EnvironmentPack)
 |0x1F0|uint|Flags|[PostParamsParamBlockFlags](#PostParamsParamBlockFlags)
 
 ## PostParamsParamBlockFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x1|DepthOfFieldEnable|
 |0x2|DepthOfFieldHighQuality|
