@@ -25,7 +25,7 @@
 |0x54|uint|StreamingBlockVolumeDataOffset|[InstanceCheckVolumeData](#InstanceCheckVolumeData)
 
 ## InstanceChunkFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x4|NoShadow|
 
