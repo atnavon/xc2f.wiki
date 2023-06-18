@@ -261,8 +261,8 @@ Offsets from [LightPack](#LightPack)
 |-|-|-|-|
 |0x0|uint|Magic|'LBIG'
 |0x4|uint|Version|20000
-|0x8|uint|LightsCount|[GlobalIBLLight\[\]](#GlobalIBLLight)
-|0xC|uint|LightsOffset|
+|0x8|uint|LightsCount|
+|0xC|uint|LightsOffset|[GlobalIBLLight\[\]](#GlobalIBLLight)
 |0x10|uint|RawDataOffset|byte[]
 |0x14|uint|RawDataSize|
 
