@@ -18,7 +18,7 @@
 |0x38|uint|PartDataOffset|[BaseChunkPartData](#BaseChunkPartData)
 
 ## BaseChunkFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x4|NoShadow|
 
@@ -64,7 +64,7 @@
 |0x10|uint|Flags|[BaseChunkPartDataFlags](#BaseChunkPartDataFlags)
 
 ## BaseChunkPartDataFlags
-|Offset|Value|Notes|
+|Value|Name|Notes|
 |-|-|-|
 |0x1|GeometryLod|
 
