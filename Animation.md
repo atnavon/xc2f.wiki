@@ -147,7 +147,7 @@ Can be [UncompressedAnimation](#uncompressedanimation), [CubicAnimation](#cubica
 |0x10|uint|TrackIndicesCount|
 
 ## ExtraTrackAnimation
-Can be [UncompressedExtraTrackAnimation](#uncompressedanimation) or [CubicExtraTrackAnimation](#cubicanimation) depending on type
+Can be [UncompressedExtraTrackAnimation](#uncompressedextratrackanimation) or [CubicExtraTrackAnimation](#cubicextratrackanimation) depending on type
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|void*|RuntimeVftable|
