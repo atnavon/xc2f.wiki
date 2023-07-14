@@ -35,9 +35,9 @@ Can be [UncompressedAnimation](#uncompressedanimation), [CubicAnimation](#cubica
 |0x24|float|Fps|
 |0x28|float|FpsRcp|
 |0x2C|uint|FramesCount|
-|0x30|Notify*|Notifies|
+|0x30|[AnimationNotify*](#AnimationNotify)|Notifies|
 |0x38|uint|NotifiesCount|
-|0x40|Locomotion*|Locomotion|
+|0x40|[AnimationLocomotion*](#AnimationLocomotion)|Locomotion|
 
 ## AnimationType
 |Value|Name|Notes|
@@ -64,6 +64,21 @@ Can be [UncompressedAnimation](#uncompressedanimation), [CubicAnimation](#cubica
 |-|-|-|
 |0|Blend|
 |1|Add|
+
+## AnimationNotify
+|Offset|Type|Name|Notes|
+|-|-|-|-|
+|0x0|float|Time|
+|0x8|char *|Name|
+|0x10|void*|Value|
+
+## AnimationLocomotion
+|Offset|Type|Name|Notes|
+|-|-|-|-|
+|0x0|float3|Axis|
+|0x10|float|FpsRcp|
+|0x18|float4*|Frames|
+|0x20|uint|FramesCount|
 
 ## UncompressedAnimation
 |Offset|Type|Name|Notes|
