@@ -35,9 +35,9 @@ Can be [UncompressedAnimation](#uncompressedanimation), [CubicAnimation](#cubica
 |0x24|float|Fps|
 |0x28|float|FpsRcp|
 |0x2C|uint|FramesCount|
-|0x30|[AnimationNotify*](#AnimationNotify)|Notifies|
+|0x30|[AnimationNotify*](#animationnotify)|Notifies|
 |0x38|uint|NotifiesCount|
-|0x40|[AnimationLocomotion*](#AnimationLocomotion)|Locomotion|
+|0x40|[AnimationLocomotion*](#animationlocomotion)|Locomotion|
 
 ## AnimationType
 |Value|Name|Notes|
