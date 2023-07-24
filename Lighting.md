@@ -3,16 +3,16 @@
 |-|-|-|-|
 |0x0|uint|Magic|'TGLD'
 |0x4|uint|Version|10008
-|0x8|uint|LightDataOffset|[LightData](#LightData)
-|0xC|uint|LightInstanceDataOffset|[LightInstanceData](#LightInstanceData)
+|0x8|uint|LightDataOffset|[LightData](#lightdata)
+|0xC|uint|LightInstanceDataOffset|[LightInstanceData](#lightinstancedata)
 |0x10|uint||Always 0
-|0x14|uint|FogDataOffset|[FogData](#FogData)
+|0x14|uint|FogDataOffset|[FogData](#fogdata)
 |0x18|uint||Always 0
-|0x1C|uint|TimeDataOffset|[TimeData](#TimeData)
-|0x20|uint|AnimationDataOffset|[AnimationData](#AnimationData)
-|0x24|uint|ZoneDataOffset|[ZoneData](#ZoneData)
-|0x28|uint|Flags|[LightPackFlags](#LightPackFlags)
-|0x2C|uint|ClipGroupDataOffset|[ClipGroupData](https://github.com/atnavon/xc2f/wiki/map-clipping#ClipGroupData), only if Flags & ClipGroup
+|0x1C|uint|TimeDataOffset|[TimeData](#timedata)
+|0x20|uint|AnimationDataOffset|[AnimationData](#animationdata)
+|0x24|uint|ZoneDataOffset|[ZoneData](#zonedata)
+|0x28|uint|Flags|[LightPackFlags](#lightpackflags)
+|0x2C|uint|ClipGroupDataOffset|[ClipGroupData](https://github.com/atnavon/xc2f/wiki/map-clipping#clipgroupdata), only if Flags & ClipGroup
 
 ## LightPackFlags
 |Value|Name|Notes|
@@ -21,11 +21,11 @@
 |0x10000|ClipGroup|
 
 ## LightData
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|LightsCount|
-|0x4|uint|LightsOffset|[Light\[\]](#Light)
+|0x4|uint|LightsOffset|[Light\[\]](#light)
 |0x8|uint|TexturesOffset|
 |0xC|uint|TexturesCount|
 |0x10|uint|AmbientLightCount|
@@ -34,16 +34,16 @@ Offsets from [LightPack](#LightPack)
 |0x1C|uint|SpotLightCount|
 |0x20|uint||Always 0
 |0x24|uint||Always 0
-|0x28|uint|AnimationDataOffset|[AnimationData](#AnimationData)
+|0x28|uint|AnimationDataOffset|[AnimationData](#animationdata)
 |0x2C|uint|LocalIBLLightCount|
 
 ## Light
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|ParamsOffset|
 |0x4|uint|Type|
-|0x8|uint|Flags|[LightFlags](#LightFlags)
+|0x8|uint|Flags|[LightFlags](#lightflags)
 |0xC|float3|Color|
 |0x18|float|Intensity|
 |0x1C|float||
@@ -70,13 +70,13 @@ Offsets from [LightPack](#LightPack)
 |0x10000000|Subtractive||
 
 ## LightInstanceData
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|InstancesCount|
-|0x4|uint|InstancesOffset|[LightInstance\[\]](#LightInstance)
+|0x4|uint|InstancesOffset|[LightInstance\[\]](#lightinstance)
 |0x8|uint|TreeNodesCount|
-|0xC|uint|TreeNodesOffset|[LightTreeNode\[\]](#LightTreeNode)
+|0xC|uint|TreeNodesOffset|[LightTreeNode\[\]](#lighttreenode)
 
 ## LightInstance
 |Offset|Type|Name|Notes|
@@ -93,7 +93,7 @@ Offsets from [LightPack](#LightPack)
 |0x6C|uint||Always 0
 
 ## LightTreeNode
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|float3|BoundsMax|
@@ -104,22 +104,22 @@ Offsets from [LightPack](#LightPack)
 |0x22|ushort|LightIndicesCount|
 
 ## AnimationData
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|AnimationsCount|
-|0x4|uint|AnimationsOffset|[Animation\[\]](#Animation)
+|0x4|uint|AnimationsOffset|[Animation\[\]](#animation)
 |0x8|uint|ChannelsCount|
-|0xC|uint|ChannelsOffset|[AnimationChannel\[\]](#AnimationChannel)
+|0xC|uint|ChannelsOffset|[AnimationChannel\[\]](#animationchannel)
 |0x10|uint|KeyframesCount|
-|0x14|uint|KeyframesOffset|[AnimationKeyframe\[\]](#AnimationKeyframe)
+|0x14|uint|KeyframesOffset|[AnimationKeyframe\[\]](#animationkeyframe)
 |0x18|uint|IntKeyframesCount|
 |0x1C|uint|IntKeyframesOffset|
 |0x20|uint|ConstantsCount|
 |0x24|uint|ConstantsOffset|float[]
 
 ## Animation
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|ushort|ChannelsStartIndex|
@@ -147,10 +147,10 @@ Offsets from [LightPack](#LightPack)
 |0xC|uint|Time|
 
 ## FogData
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|FogsOffset|[Fog\[\]](#Fog)
+|0x0|uint|FogsOffset|[Fog\[\]](#fog)
 |0x4|uint|FogsCount|
 
 ## Fog
@@ -169,7 +169,7 @@ Offsets from [LightPack](#LightPack)
 |0x40|float|GodRayFalloff|
 |0x44|ushort|AnimationIndex|
 |0x46|ushort|TimeGroupIndex|
-|0x48|ushort|Flags|[FogFlags](#FogFlags)
+|0x48|ushort|Flags|[FogFlags](#fogflags)
 |0x4A|ushort|Type|
 |0x4C|ushort|ZoneGroupIndex|
 |0x50|float|SkyIntensity|
@@ -185,27 +185,27 @@ Offsets from [LightPack](#LightPack)
 |0x400|NoWeatherBlend||
 
 ## TimeData
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|GroupsCount|
-|0x4|uint|GroupsOffset|[TimeGroup\[\]](#TimeGroup)
+|0x4|uint|GroupsOffset|[TimeGroup\[\]](#timegroup)
 
 ## TimeGroup
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|WeatherBitmap|
 |0x4|uint|WeathersCount|
-|0x8|uint|WeathersOffset|[TimeWeather\[\]](#TimeWeather)
+|0x8|uint|WeathersOffset|[TimeWeather\[\]](#timeweather)
 
 ## TimeWeather
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|WeatherBitmap|
 |0x4|uint|IntervalsCount|
-|0x8|uint|IntervalsOffset|[TimeWeatherIntervalLight\[\]](#TimeWeatherIntervalLight) or [TimeWeatherIntervalFog\[\]](#TimeWeatherIntervalFog)
+|0x8|uint|IntervalsOffset|[TimeWeatherIntervalLight\[\]](#timeweatherintervallight) or [TimeWeatherIntervalFog\[\]](#timeweatherintervalfog)
 
 ## TimeWeatherIntervalLight
 |Offset|Type|Name|Notes|
@@ -234,18 +234,18 @@ Offsets from [LightPack](#LightPack)
 |0x48|float|SkyIntensity|
 
 ## ZoneData
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|GroupsCount|
-|0x4|uint|GroupsOffset|[ZoneGroup\[\]](#ZoneGroup)
+|0x4|uint|GroupsOffset|[ZoneGroup\[\]](#zonegroup)
 
 ## ZoneGroup
-Offsets from [LightPack](#LightPack)
+Offsets from [LightPack](#lightpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|LightAlternativesCount|
-|0x4|uint|LightAlternativesOffset|[ZoneLightAlternatives\[\]](#ZoneLightAlternatives)
+|0x4|uint|LightAlternativesOffset|[ZoneLightAlternatives\[\]](#zonelightalternatives)
 |0x8|uint|ZoneId|
 |0xC|uint||Always 0
 |0x10|uint||Always 0
@@ -262,12 +262,12 @@ Offsets from [LightPack](#LightPack)
 |0x0|uint|Magic|'LBIG'
 |0x4|uint|Version|20000
 |0x8|uint|LightsCount|
-|0xC|uint|LightsOffset|[GlobalIBLLight\[\]](#GlobalIBLLight)
+|0xC|uint|LightsOffset|[GlobalIBLLight\[\]](#globalibllight)
 |0x10|uint|RawDataOffset|byte[]
 |0x14|uint|RawDataSize|
 
 ## GlobalIBLLight
-Offsets from [GlobalIBLPack](#GlobalIBLPack)
+Offsets from [GlobalIBLPack](#globaliblpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|float3|Position|
@@ -281,11 +281,11 @@ Offsets from [GlobalIBLPack](#GlobalIBLPack)
 |0x40|float|BoundsRadius|
 |0x44|float4x4|WorldMatrix|
 |0x84|uint|NameOffset|char[]
-|0x88|uint|ChannelTexturesOffset|[GlobalIBLChannelTexture\[\]](#GlobalIBLChannelTexture)
+|0x88|uint|ChannelTexturesOffset|[GlobalIBLChannelTexture\[\]](#globaliblchanneltexture)
 |0x8C|uint|ChannelTexturesCount|
-|0x90|uint|ChannelSHCoefficientsOffset|[GlobalIBLChannelSHCoefficients\[\]](#GlobalIBLChannelSHCoefficients)
+|0x90|uint|ChannelSHCoefficientsOffset|[GlobalIBLChannelSHCoefficients\[\]](#globaliblchannelshcoefficients)
 |0x94|uint|ChannelSHCoefficientsCount|
-|0x98|uint|MeshesOffset|[GlobalIBLMesh\[\]](#GlobalIBLMesh)
+|0x98|uint|MeshesOffset|[GlobalIBLMesh\[\]](#globaliblmesh)
 |0x9C|uint|MeshesCount|
 |0xA0|uint||Always 0
 |0xA4|uint||Always 0
@@ -312,31 +312,31 @@ Offsets from [GlobalIBLPack](#GlobalIBLPack)
 |0x6C|float[9]||
 
 ## GlobalIBLChannelTexture
-Offsets from [GlobalIBLPack](#GlobalIBLPack)
+Offsets from [GlobalIBLPack](#globaliblpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|DataOffset|ends with [TextureDataFooter](https://github.com/atnavon/xc2f/wiki/textures#TextureDataFooter)
+|0x0|uint|DataOffset|ends with [TextureDataFooter](https://github.com/atnavon/xc2f/wiki/textures#texturedatafooter)
 |0x4|uint|DataSize|
 |0x8|uint||Always 0
 |0xC|uint||Always 0
 
 ## GlobalIBLMesh
-Offsets from [GlobalIBLPack](#GlobalIBLPack)
+Offsets from [GlobalIBLPack](#globaliblpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|float4x4|WorldMatrix|
 |0x40|float3|BoundsMin|
 |0x4C|float3|BoundsMax|
 |0x58|float|BoundsRadius|
-|0x5C|uint|VerticesOffset|offset from [GlobalIBLPack](#GlobalIBLPack)::RawData
+|0x5C|uint|VerticesOffset|offset from [GlobalIBLPack](#globaliblpack)::RawData
 |0x60|uint|VerticesCount|
 |0x64|uint|VerticesStride|
-|0x68|uint|IndicesOffset|offset from [GlobalIBLPack](#GlobalIBLPack)::RawData
+|0x68|uint|IndicesOffset|offset from [GlobalIBLPack](#globaliblpack)::RawData
 |0x6C|uint|IndicesCount|
 |0x70|uint|IndicesStride|
 |0x74|byte|FadeDir|
 |0x75|byte|FadeShape|
-|0x78|uint|FadeParamsOffset|[GlobalIBLMeshFadeParams](#GlobalIBLMeshFadeParams), only if FadeDir > 0
+|0x78|uint|FadeParamsOffset|[GlobalIBLMeshFadeParams](#globaliblmeshfadeparams), only if FadeDir > 0
 |0x7C|uint||Always 0
 |0x80|uint||Always 0
 

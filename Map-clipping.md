@@ -18,7 +18,7 @@
 |0x3C|float|HeightPlaneDistance|
 
 ## ClipPlaneInfo
-Offsets from [ClipPlanePack](#ClipPlanePack)
+Offsets from [ClipPlanePack](#clipplanepack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint||Always 0
@@ -61,17 +61,17 @@ Offsets from [ClipPlanePack](#ClipPlanePack)
 |0x60|uint|ExcludeNodesOffset|
 
 ## ClipGroupData
-Offsets from parent of [ClipGroupData](#ClipGroupData)
+Offsets from parent of [ClipGroupData](#clipgroupdata)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|GroupsOffset|[ClipGroup\[\]](#ClipGroup)
+|0x0|uint|GroupsOffset|[ClipGroup\[\]](#clipgroup)
 |0x4|uint|GroupsCount|
 
 ## ClipGroup
-Offsets from parent of [ClipGroupData](#ClipGroupData)
+Offsets from parent of [ClipGroupData](#clipgroupdata)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|ItemsOffset|[ClipGroupItem\[\]](#ClipGroupItem)
+|0x0|uint|ItemsOffset|[ClipGroupItem\[\]](#clipgroupitem)
 |0x4|uint|ItemsCount|
 
 ## ClipGroupItem

@@ -1,28 +1,28 @@
 ## GeometryPack
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|VertexBuffersOffset|[VertexBuffer\[\]](#VertexBuffer)
+|0x0|uint|VertexBuffersOffset|[VertexBuffer\[\]](#vertexbuffer)
 |0x4|uint|VertexBuffersCount|
-|0x8|uint|IndexBuffersOffset|[IndexBuffer\[\]](#IndexBuffer)
+|0x8|uint|IndexBuffersOffset|[IndexBuffer\[\]](#indexbuffer)
 |0xC|uint|IndexBuffersCount|
 |0x10|ushort[5]|WeightVertexBufferIndices|
-|0x1C|uint|VertexBufferExtInfosOffset|[VertexBufferExtInfo\[\]](#VertexBufferExtInfo)
-|0x20|uint|ToonOutlineBuffersOffset|[ToonOutlineBuffer\[\]](#ToonOutlineBuffer)
+|0x1C|uint|VertexBufferExtInfosOffset|[VertexBufferExtInfo\[\]](#vertexbufferextinfo)
+|0x20|uint|ToonOutlineBuffersOffset|[ToonOutlineBuffer\[\]](#toonoutlinebuffer)
 |0x24|uint|ToonOutlineBuffersCount|
-|0x28|uint|MorphDataOffset|[MorphData](#MorphData)
+|0x28|uint|MorphDataOffset|[MorphData](#morphdata)
 |0x2C|uint|RawDataSize|
 |0x30|uint|RawDataOffset|byte[]
-|0x34|uint|ParticleMeshDataOffset|[ParticleMeshData](#ParticleMeshData)
-|0x38|uint|WeightDataOffset|[WeightData](#WeightData)
+|0x34|uint|ParticleMeshDataOffset|[ParticleMeshData](#particlemeshdata)
+|0x38|uint|WeightDataOffset|[WeightData](#weightdata)
 
 ## VertexBuffer
-Offsets from [GeometryPack](#GeometryPack)
+Offsets from [GeometryPack](#geometrypack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|VerticesOffset|offset into [GeometryPack](#GeometryPack)::RawData
+|0x0|uint|VerticesOffset|offset into [GeometryPack](#geometrypack)::RawData
 |0x4|uint|VerticesCount|
 |0x8|uint|VerticesStride|
-|0xC|uint|InputsOffset|[VertexInput\[\]](#VertexInput)
+|0xC|uint|InputsOffset|[VertexInput\[\]](#vertexinput)
 |0x10|uint|InputsCount|
 |0x14|uint||Always 0
 |0x18|uint||Always 0
@@ -37,10 +37,10 @@ Offsets from [GeometryPack](#GeometryPack)
 ## IndexBuffer
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|IndicesOffset|offset into [GeometryPack](#GeometryPack)::RawData
+|0x0|uint|IndicesOffset|offset into [GeometryPack](#geometrypack)::RawData
 |0x4|uint|IndicesCount|
-|0x8|ushort|Primitive|[IndexPrimitive](#IndexPrimitive)
-|0xA|ushort|Format|[IndexFormat](#IndexFormat)
+|0x8|ushort|Primitive|[IndexPrimitive](#indexprimitive)
+|0xA|ushort|Format|[IndexFormat](#indexformat)
 |0xC|uint||Always 0
 |0x10|uint||Always 0
 
@@ -60,7 +60,7 @@ Offsets from [GeometryPack](#GeometryPack)
 ## ToonOutlineBuffer
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|VerticesOffset|offset into [GeometryPack](#GeometryPack)::RawData
+|0x0|uint|VerticesOffset|offset into [GeometryPack](#geometrypack)::RawData
 |0x4|uint|VerticesCount|
 |0x8|uint|VerticesStride|
 |0xC|uint||Always 0
@@ -75,16 +75,16 @@ Offsets from [GeometryPack](#GeometryPack)
 |0x8|uint||Always 0
 
 ## MorphData
-Offsets from [GeometryPack](#GeometryPack)
+Offsets from [GeometryPack](#geometrypack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|GroupsCount|
-|0x4|uint|GroupsOffset|[MorphGroup\[\]](#MorphGroup)
+|0x4|uint|GroupsOffset|[MorphGroup\[\]](#morphgroup)
 |0x8|uint|BuffersCount|
-|0xC|uint|BuffersOffset|[MorphBuffer\[\]](#MorphBuffer)
+|0xC|uint|BuffersOffset|[MorphBuffer\[\]](#morphbuffer)
 
 ## MorphGroup
-Offsets from [GeometryPack](#GeometryPack)
+Offsets from [GeometryPack](#geometrypack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|VertexBufferIndex|
@@ -99,11 +99,11 @@ Offsets from [GeometryPack](#GeometryPack)
 ## MorphBuffer
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|VerticesOffset|offset into [GeometryPack](#GeometryPack)::RawData
+|0x0|uint|VerticesOffset|offset into [GeometryPack](#geometrypack)::RawData
 |0x4|uint|VerticesCount|
 |0x8|uint|VerticesStride|
 |0xC|ushort||Always 0
-|0xE|ushort|Flags|[MorphBufferFlags](#MorphBufferFlags)
+|0xE|ushort|Flags|[MorphBufferFlags](#morphbufferflags)
 
 ## MorphBufferFlags
 |Value|Name|Notes|
@@ -116,22 +116,22 @@ Offsets from [GeometryPack](#GeometryPack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint||Always 1
-|0x4|uint|VerticesOffset|offset into [GeometryPack](#GeometryPack)::RawData
+|0x4|uint|VerticesOffset|offset into [GeometryPack](#geometrypack)::RawData
 |0x8|uint|VerticesSize|
-|0xC|uint|UniformsOffset|offset into [GeometryPack](#GeometryPack)::RawData
+|0xC|uint|UniformsOffset|offset into [GeometryPack](#geometrypack)::RawData
 |0x10|uint|UniformsSize|
 |0x14|uint|VerticesCount|
 |0x18|uint|VerticesStride|
 
 ## WeightData
-Offsets from [GeometryPack](#GeometryPack)
+Offsets from [GeometryPack](#geometrypack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|GroupsCount|
-|0x4|uint|GroupsOffset|[WeightGroup\[\]](#WeightGroup)
+|0x4|uint|GroupsOffset|[WeightGroup\[\]](#weightgroup)
 |0x8|ushort|VertexBufferIndex|
 |0xA|ushort|LodsCount|
-|0xC|uint|LodsOffset|[WeightLod\[\]](#WeightLod)
+|0xC|uint|LodsOffset|[WeightLod\[\]](#weightlod)
 
 ## WeightGroup
 |Offset|Type|Name|Notes|

@@ -4,14 +4,14 @@
 |0x0|uint|Magic|'DLMC'
 |0x4|uint|Version|10002
 |0x8|uint||Always 0
-|0xC|uint|ModelsOffset|[CloudModel\[\]](#CloudModel)
+|0xC|uint|ModelsOffset|[CloudModel\[\]](#cloudmodel)
 |0x10|uint|ModelsCount|
-|0x14|uint|MeshesOffset|[CloudMesh\[\]](#CloudMesh)
+|0x14|uint|MeshesOffset|[CloudMesh\[\]](#cloudmesh)
 |0x18|uint|MeshesCount|
-|0x1C|uint|GeometryDataOffset|[CloudGeometryData](#CloudGeometryData)
+|0x1C|uint|GeometryDataOffset|[CloudGeometryData](#cloudgeometrydata)
 
 ## CloudModel
-Offsets from [CloudModelPack](#CloudModelPack)  
+Offsets from [CloudModelPack](#cloudmodelpack)  
 Param names are questionable guesswork
 |Offset|Type|Name|Notes|
 |-|-|-|-|
@@ -56,10 +56,10 @@ Param names are questionable guesswork
 |0x4|uint|IndicesStart|
 
 ## CloudGeometryData
-Offsets from [CloudModelPack](#CloudModelPack)
+Offsets from [CloudModelPack](#cloudmodelpack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|BuffersOffset|[CloudGeometryBuffer\[\]](#CloudGeometryBuffer)
+|0x0|uint|BuffersOffset|[CloudGeometryBuffer\[\]](#cloudgeometrybuffer)
 |0x4|uint|BuffersCount|
 |0x8|uint|RawDataOffset|byte[]
 |0xC|uint|RawDataSize|
@@ -67,7 +67,7 @@ Offsets from [CloudModelPack](#CloudModelPack)
 ## CloudGeometryBuffer
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|VertexDataOffset|offset into [CloudGeometryData](#CloudGeometryData)::RawData
+|0x0|uint|VertexDataOffset|offset into [CloudGeometryData](#cloudgeometrydata)::RawData
 |0x4|uint|VertexDataSize|
-|0x8|uint|IndexDataOffset|offset into [CloudGeometryData](#CloudGeometryData)::RawData
+|0x8|uint|IndexDataOffset|offset into [CloudGeometryData](#cloudgeometrydata)::RawData
 |0xC|uint|IndexDataSize|

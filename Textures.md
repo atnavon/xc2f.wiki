@@ -2,15 +2,15 @@
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|TexturesCount|
-|0x4|uint|TexturesOffset|[Texture\[\]](#Texture)
+|0x4|uint|TexturesOffset|[Texture\[\]](#texture)
 
 ## Texture
-Offsets from [TexturePack](#TexturePack)
+Offsets from [TexturePack](#texturepack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint||
 |0x4|uint|DataSize|
-|0x8|uint|DataOffset|ends with [TextureDataFooter](#TextureDataFooter)
+|0x8|uint|DataOffset|ends with [TextureDataFooter](#texturedatafooter)
 |0xC|uint|NameOffset|char[]
 
 ## TextureDataFooter

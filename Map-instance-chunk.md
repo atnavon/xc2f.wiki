@@ -1,28 +1,28 @@
 ## InstanceChunkHeader
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|Flags|[InstanceChunkFlags](#InstanceChunkFlags)
+|0x0|uint|Flags|[InstanceChunkFlags](#instancechunkflags)
 |0x4|uint||Always 0
 |0x8|uint||Always 0
-|0xC|uint|ModelPackOffset|[ModelPack](https://github.com/atnavon/xc2f/wiki/models#ModelPack)
-|0x10|uint|MaterialPackOffset|[MaterialPack](https://github.com/atnavon/xc2f/wiki/materials#MaterialPack)
-|0x14|uint|MaterialAnimationPackOffset|[MaterialAnimationPack](https://github.com/atnavon/xc2f/wiki/materials#MaterialAnimationPack)
-|0x18|uint|InstancePackOffset|[InstancePack](#InstancePack)
-|0x1C|uint|GeometryPackOffset|[GeometryPack](https://github.com/atnavon/xc2f/wiki/geometry#GeometryPack)
-|0x20|uint|MapTexturesOffset|[MapTexture\[\]](https://github.com/atnavon/xc2f/wiki/map#MapTexture)
+|0xC|uint|ModelPackOffset|[ModelPack](https://github.com/atnavon/xc2f/wiki/models#modelpack)
+|0x10|uint|MaterialPackOffset|[MaterialPack](https://github.com/atnavon/xc2f/wiki/materials#materialpack)
+|0x14|uint|MaterialAnimationPackOffset|[MaterialAnimationPack](https://github.com/atnavon/xc2f/wiki/materials#materialanimationpack)
+|0x18|uint|InstancePackOffset|[InstancePack](#instancepack)
+|0x1C|uint|GeometryPackOffset|[GeometryPack](https://github.com/atnavon/xc2f/wiki/geometry#geometrypack)
+|0x20|uint|MapTexturesOffset|[MapTexture\[\]](https://github.com/atnavon/xc2f/wiki/map#maptexture)
 |0x24|uint|MapTexturesCount|
-|0x28|uint|MapGeometryPacksOffset|[MapGeometryPack\[\]](https://github.com/atnavon/xc2f/wiki/map#MapGeometryPack)
+|0x28|uint|MapGeometryPacksOffset|[MapGeometryPack\[\]](https://github.com/atnavon/xc2f/wiki/map#mapgeometrypack)
 |0x2C|uint|MapGeometryPacksCount|
 |0x30|uint||Always 0
 |0x34|uint||Always 0
-|0x38|uint|ExtraInstancePackInfosOffset|[ExtraInstancePackInfo\[\]](#ExtraInstancePackInfo)
+|0x38|uint|ExtraInstancePackInfosOffset|[ExtraInstancePackInfo\[\]](#extrainstancepackinfo)
 |0x3C|uint|ExtraInstancePackInfosCount|
 |0x40|uint||
-|0x44|uint|ShaderPackOffset|[ShaderPack](https://github.com/atnavon/xc2f/wiki/shaders#ShaderPack)
-|0x48|uint|MapTexturePacksOffset|[MapTexturePack\[\]](https://github.com/atnavon/xc2f/wiki/map#MapTexturePack)
+|0x44|uint|ShaderPackOffset|[ShaderPack](https://github.com/atnavon/xc2f/wiki/shaders#shaderpack)
+|0x48|uint|MapTexturePacksOffset|[MapTexturePack\[\]](https://github.com/atnavon/xc2f/wiki/map#maptexturepack)
 |0x4C|uint|MapTexturePacksCount|
-|0x50|uint|RequireVolumeDataOffset|[InstanceCheckVolumeData](#InstanceCheckVolumeData)
-|0x54|uint|StreamingBlockVolumeDataOffset|[InstanceCheckVolumeData](#InstanceCheckVolumeData)
+|0x50|uint|RequireVolumeDataOffset|[InstanceCheckVolumeData](#instancecheckvolumedata)
+|0x54|uint|StreamingBlockVolumeDataOffset|[InstanceCheckVolumeData](#instancecheckvolumedata)
 
 ## InstanceChunkFlags
 |Value|Name|Notes|
@@ -34,26 +34,26 @@
 |-|-|-|-|
 |0x0|uint||Always 0
 |0x4|uint|ModelGroupsCount|
-|0x8|uint|ModelGroupsOffset|[InstanceModelGroup\[\]](#InstanceModelGroup)
+|0x8|uint|ModelGroupsOffset|[InstanceModelGroup\[\]](#instancemodelgroup)
 |0xC|uint|ModelLodsCount|
-|0x10|uint|ModelLodsOffset|[InstanceModelLod\[\]](#InstanceModelLod)
+|0x10|uint|ModelLodsOffset|[InstanceModelLod\[\]](#instancemodellod)
 |0x14|uint|InstancesCount|
-|0x18|uint|InstancesOffset|[Instance\[\]](#Instance)
+|0x18|uint|InstancesOffset|[Instance\[\]](#instance)
 |0x1C|uint|LinkedModelRenderTreeNodeIndicesCount|
 |0x20|uint|LinkedModelRenderTreeNodeIndicesOffset|ushort[]
 |0x24|uint|RenderTreeNodesCount|
-|0x28|uint|RenderTreeNodesOffset|[InstanceRenderTreeNode\[\]](#InstanceRenderTreeNode)
+|0x28|uint|RenderTreeNodesOffset|[InstanceRenderTreeNode\[\]](#instancerendertreenode)
 |0x2C|uint|RenderTreeRootNodesCount|
 |0x30|uint||Always 0
 |0x34|uint||Always 0
-|0x38|uint|LinkedModelsOffset|[InstanceLinkedModel\[\]](#InstanceLinkedModel)
+|0x38|uint|LinkedModelsOffset|[InstanceLinkedModel\[\]](#instancelinkedmodel)
 |0x3C|uint|LinkedModelsCount|
 |0x40|uint||Always 0
 |0x44|uint|AnimatedPartsStartIndex|
 |0x48|uint|AnimatedPartsCount|
-|0x4C|uint|StreamingTreeOffset|[InstanceStreamingTree](#InstanceStreamingTree)
+|0x4C|uint|StreamingTreeOffset|[InstanceStreamingTree](#instancestreamingtree)
 |0x50|uint||Always 0
-|0x54|uint|ClipGroupDataOffset|[ClipGroupData](https://github.com/atnavon/xc2f/wiki/map-clipping#ClipGroupData)
+|0x54|uint|ClipGroupDataOffset|[ClipGroupData](https://github.com/atnavon/xc2f/wiki/map-clipping#clipgroupdata)
 |0x58|uint|InstanceAnimatedPartsStartIndex|
 |0x5C|uint|InstanceAnimatedPartsCount|
 |0x60|uint|StaticPartsStartIndex|
@@ -63,19 +63,19 @@
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|InstancesCount|
-|0x4|uint|InstancesOffset|[Instance\[\]](#Instance)
+|0x4|uint|InstancesOffset|[Instance\[\]](#instance)
 |0x8|uint|LinkedModelRenderTreeNodeIndicesCount|
 |0xC|uint|LinkedModelRenderTreeNodeIndicesOffset|ushort[]
 |0x10|uint|RenderTreeNodesCount|
-|0x14|uint|RenderTreeNodesOffset|[InstanceRenderTreeNode\[\]](#InstanceRenderTreeNode)
+|0x14|uint|RenderTreeNodesOffset|[InstanceRenderTreeNode\[\]](#instancerendertreenode)
 |0x18|uint|RenderTreeRootNodesCount|
 |0x1C|uint||Always 0
 |0x20|uint||Always 0
 |0x24|uint|AnimatedPartsStartIndex|
 |0x28|uint|AnimatedPartsCount|
-|0x2C|uint|StreamingTreeOffset|[InstanceStreamingTree](#InstanceStreamingTree)
+|0x2C|uint|StreamingTreeOffset|[InstanceStreamingTree](#instancestreamingtree)
 |0x30|uint||Always 0
-|0x34|uint|ClipGroupDataOffset|[ClipGroupData](https://github.com/atnavon/xc2f/wiki/map-clipping#ClipGroupData)
+|0x34|uint|ClipGroupDataOffset|[ClipGroupData](https://github.com/atnavon/xc2f/wiki/map-clipping#clipgroupdata)
 |0x38|uint|InstanceAnimatedPartsStartIndex|
 |0x3C|uint|InstanceAnimatedPartsCount|
 |0x40|uint|StaticPartsStartIndex|
@@ -105,7 +105,7 @@
 ## InstanceLinkedModel
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|MapGeometryPacksOffset|[MapGeometryPack\[\]](https://github.com/atnavon/xc2f/wiki/map#MapGeometryPack)
+|0x0|uint|MapGeometryPacksOffset|[MapGeometryPack\[\]](https://github.com/atnavon/xc2f/wiki/map#mapgeometrypack)
 |0x4|uint|MapGeometryPacksCount|
 |0x8|uint||
 |0xC|uint||
@@ -137,19 +137,19 @@
 |0x1E|ushort|InstanceIndicesCount|
 
 ## InstanceStreamingTree
-Offsets from [InstancePack](#InstancePack) or [ExtraInstancePack](#ExtraInstancePack)
+Offsets from [InstancePack](#instancepack) or [ExtraInstancePack](#extrainstancepack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
-|0x0|uint|MapGeometryPacksOffset|[MapGeometryPack\[\]](https://github.com/atnavon/xc2f/wiki/map#MapGeometryPack)
+|0x0|uint|MapGeometryPacksOffset|[MapGeometryPack\[\]](https://github.com/atnavon/xc2f/wiki/map#mapgeometrypack)
 |0x4|uint|MapGeometryPacksCount|
-|0x8|uint|MapTexturesOffset|[MapTexture\[\]](https://github.com/atnavon/xc2f/wiki/map#MapTexture)
+|0x8|uint|MapTexturesOffset|[MapTexture\[\]](https://github.com/atnavon/xc2f/wiki/map#maptexture)
 |0xC|uint|MapTexturesCount|
-|0x10|uint|NodesOffset|[InstanceStreamingTreeNode\[\]](#InstanceStreamingTreeNode)
+|0x10|uint|NodesOffset|[InstanceStreamingTreeNode\[\]](#instancestreamingtreenode)
 |0x14|uint|NodesCount|
 |0x18|uint|RootNodesCount|
 
 ## InstanceStreamingTreeNode
-Offsets from [InstancePack](#InstancePack) or [ExtraInstancePack](#ExtraInstancePack)
+Offsets from [InstancePack](#instancepack) or [ExtraInstancePack](#extrainstancepack)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|float3|BoundsCenter|
@@ -160,7 +160,7 @@ Offsets from [InstancePack](#InstancePack) or [ExtraInstancePack](#ExtraInstance
 |0x24|ushort|ChildNodeIndicesCount|
 |0x26|ushort|MapGeometryPackIndicesCount|
 |0x28|ushort|MapTextureIndicesCount|
-|0x2A|ushort|Flags|[InstanceStreamingTreeNodeFlags](#InstanceStreamingTreeNodeFlags)
+|0x2A|ushort|Flags|[InstanceStreamingTreeNodeFlags](#instancestreamingtreenodeflags)
 |0x2C|uint||Always 0
 
 ## InstanceStreamingTreeNodeFlags
@@ -171,11 +171,11 @@ Offsets from [InstancePack](#InstancePack) or [ExtraInstancePack](#ExtraInstance
 |0x8|ChildNodes||
 
 ## InstanceCheckVolumeData
-Offsets from [InstanceChunkHeader](#InstanceChunkHeader)
+Offsets from [InstanceChunkHeader](#instancechunkheader)
 |Offset|Type|Name|Notes|
 |-|-|-|-|
 |0x0|uint|VolumesCount|
-|0x4|uint|VolumesOffset|[InstanceCheckVolume\[\]](#InstanceCheckVolume)
+|0x4|uint|VolumesOffset|[InstanceCheckVolume\[\]](#instancecheckvolume)
 
 ## InstanceCheckVolume
 |Offset|Type|Name|Notes|
