@@ -9,7 +9,7 @@
 |0x14|uint|WorkValueCount|
 |0x18|uint|VariablesOffset|[MaterialVariable\[\]](#materialvariable)
 |0x1C|uint|VariableCount|
-|0x20|uint|WorkCallbackDataOffset|
+|0x20|uint|WorkCallbackDataOffset|[WorkCallbackData](#workcallbackdata)
 |0x24|uint||
 |0x28|uint|TechniquesOffset|
 |0x2C|uint|TechniqueCount|
@@ -20,7 +20,7 @@
 |0x40|uint|AvatarFlags|
 |0x44|uint|ExtFlags|
 |0x48|uint||
-|0x4C|uint|DisplayConditionDataOffset|
+|0x4C|uint|DisplayConditionDataOffset|[DisplayConditionData](#displayconditiondata)
 |0x50|uint|FurShaderDataOffset|
 |0x54|uint||
 |0x58|uint||
@@ -175,7 +175,22 @@ Offsets from [MaterialPack](#materialpack)
 |33|CalcPrjDefCall||
 |34|CalcPrjAlpha||
 
-## workprecallbacktype
+## WorkPreCallbackType
 |Value|Name|Notes|
 |-|-|-|
 |0|TransVal||
+
+## DisplayConditionData
+Offsets from [MaterialPack](#materialpack)
+|Offset|Type|Name|Notes|
+|-|-|-|-|
+|0x0|uint|DisplayConditionsCount|[DisplayCondition\[\]](#displaycondition)
+|0x4|uint|DisplayConditionsOffset|
+
+## DisplayCondition
+|Offset|Type|Name|Notes|
+|-|-|-|-|
+|0x0|uint|Flags|
+|0x4|ushort|MaterialIndex|
+|0x6|ushort||
+|0x8|uint||
